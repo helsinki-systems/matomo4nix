@@ -693,9 +693,9 @@
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "8a7bc3b7c40c2ce83fe8437b40a097958f2e6049ee9def099edff001ecff4c75",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.10.2",
-    "version": "5.10.2",
+    "sha256": "f448113923d6e683b3cc902512d268b7fd4ae12a06bc95637d82d54ce503079e",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.11.0",
+    "version": "5.11.0",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -1287,9 +1287,9 @@
     "displayName": "Profile Gravatar"
   },
   "ProtectTrackID": {
-    "sha256": "ef12a8cb6fe45668b47dee51332f3313bf5cef137e02d463d64c593ffa79569d",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/ProtectTrackID/download/3.3.0",
-    "version": "3.3.0",
+    "sha256": "6fdb23dc3b7cc53222d87c73471f33ca557bc57f3af45cea00ea71d9c608103e",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/ProtectTrackID/download/4.0.0",
+    "version": "4.0.0",
     "description": "Provides a option to protect idSite using hash instead default numeric.",
     "homepage": "https://github.com/joubertredrat/Matomo-ProtectTrackID",
     "license": "MIT",
