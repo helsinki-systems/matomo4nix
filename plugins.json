@@ -504,9 +504,9 @@
     "displayName": "Dynamic Device Detector Cache"
   },
   "EcommerceEnhanced": {
-    "sha256": "ba07d4a4b2215abb8977df883c601ce5aba8d7a953c579257b912fb198114dc4",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/EcommerceEnhanced/download/6.0.5",
-    "version": "6.0.5",
+    "sha256": "4f7a7577399bd35f28e66e95765f84fb3952c0d523cb7199fb0c5c79d868012a",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/EcommerceEnhanced/download/6.0.6",
+    "version": "6.0.6",
     "description": "Reads your shop's GA4 dataLayer and adds brands, variants, item lists, promotions, coupons, checkout funnels and buyer reports to Matomo ecommerce.",
     "homepage": "https://openmost.com/matomo/extensions/ecommerce-enhanced",
     "license": "GPL-3.0+",
