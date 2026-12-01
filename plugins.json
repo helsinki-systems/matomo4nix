@@ -648,9 +648,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "62a6d276c99ea91291b57755aacf6f079a196843c2ff753c93658b30bc0d6412",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.4.0",
-    "version": "6.4.0",
+    "sha256": "7839a7ba068c7b9a091811042c04fc865e111064b5127afe3c8ef75b095a9a9d",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.7.0",
+    "version": "6.7.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -675,9 +675,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "c4f407b071bea9f75ced5a75edfafef1d0f9751ec37f9fd34ea764d0b49a7418",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.4.0",
-    "version": "6.4.0",
+    "sha256": "4beaa92383ec956e050bdbe86335bd9cf1b765173b81b5bff6bb01c8fbcca286",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.5.0",
+    "version": "6.5.0",
     "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
