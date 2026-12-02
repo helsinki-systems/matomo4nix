@@ -306,9 +306,9 @@
     "displayName": "Custom Dimensions"
   },
   "CustomDimensionsManager": {
-    "sha256": "17e62b29246a6f5a7ea62c44c97c68e1fe0575f9fbbbdcf18f4348a32bada29e",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomDimensionsManager/download/0.1.2",
-    "version": "0.1.2",
+    "sha256": "7166d3de746c7a72b285b4fc874d6de504673c64c3572ac8b932f7e03207f5dd",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomDimensionsManager/download/1.0.0",
+    "version": "1.0.0",
     "description": "Manage custom dimensions configuration. Console interface only.",
     "homepage": "https://github.com/NatLibFi/CustomDimensionsManager",
     "license": "GPL v3+",
@@ -648,9 +648,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "7839a7ba068c7b9a091811042c04fc865e111064b5127afe3c8ef75b095a9a9d",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.7.0",
-    "version": "6.7.0",
+    "sha256": "321e4aaf7eda70a7f0589581ad11fc3629c06a8bdaaf3c50fbc6868631b15de3",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.13.0",
+    "version": "6.13.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -675,9 +675,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "4beaa92383ec956e050bdbe86335bd9cf1b765173b81b5bff6bb01c8fbcca286",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.5.0",
-    "version": "6.5.0",
+    "sha256": "b2c7bf5bb89bd6d1ea633dcfa23716fdc5e179e628895bf2a221f212b5c9b9b3",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.6.0",
+    "version": "6.6.0",
     "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
@@ -880,6 +880,15 @@
     "homepage": "https://github.com/ip2location/ip2proxy-matomo",
     "license": "GPL-3.0+",
     "displayName": "IP2Proxy"
+  },
+  "IPGeolocation": {
+    "sha256": "e06f3f3a62f688dee4fb254f679d403cdd4d51d683c5defc65d862b2fff02c2b",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/IPGeolocation/download/0.1.0",
+    "version": "0.1.0",
+    "description": "Flag bot, proxy, VPN, Tor and data center visits, exclude them if you want, and locate visitors with IPGeolocation.io databases on your server.",
+    "homepage": "https://ipgeolocation.io",
+    "license": "GPL-3.0+",
+    "displayName": "IPGeolocation"
   },
   "IPReports": {
     "sha256": "720a1e9ee07a7741f0de4eb553ea459ab541973574810320b35743e8307f7fa0",
@@ -1161,9 +1170,9 @@
     "displayName": "Microsoft Teams"
   },
   "Migration": {
-    "sha256": "413f03eaeaf74db283c45cbba63c04e7bf8530140e6f98cc2a5260b9c2cdb213",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Migration/download/6.1.0",
-    "version": "6.1.0",
+    "sha256": "d78c1c7b9519ffd7d3a499d3a452ccd47d8c3c046a296990cc14cb8d2f8b40f0",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Migration/download/6.1.1",
+    "version": "6.1.1",
     "description": "Migrate/copy any measurable (site, app, roll-up) from one Matomo to another Matomo.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1395,9 +1404,9 @@
     "displayName": "Rer User Dates"
   },
   "RestrictLanguageSelection": {
-    "sha256": "7c8d353ebbe6b1d0376efe61d5a710e89b0f03d7b8fb2be2bb04902955ab1baa",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/RestrictLanguageSelection/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "8067d2d72c46428d21cad3ffd18fa7ae9ba58be0721eb72cc506b1bf263e4826",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/RestrictLanguageSelection/download/6.0.1",
+    "version": "6.0.1",
     "description": "Allows you to modify the list of available languages in language selector.",
     "homepage": "https://github.com/sgiehl/piwik-plugin-RestrictLanguageSelection",
     "license": "GPL v3+",
