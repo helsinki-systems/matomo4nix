@@ -648,9 +648,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "321e4aaf7eda70a7f0589581ad11fc3629c06a8bdaaf3c50fbc6868631b15de3",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.13.0",
-    "version": "6.13.0",
+    "sha256": "967aa49a02c73d46e668b5b117195e3695ee1ab07c1dee446f2ec3688f64fab2",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.14.0",
+    "version": "6.14.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -711,9 +711,9 @@
     "displayName": "Feinwerk Marketplace Connector"
   },
   "FlagCounter": {
-    "sha256": "8ec5b010df50df083e5770822356078957d6e1e0dac668cbb86acc168db8e377",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FlagCounter/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "b2e9ca9e111a94f283f3547d4924fd7b4ed49b07493414f47cc9428729f33b68",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FlagCounter/download/6.0.1",
+    "version": "6.0.1",
     "description": "This plugin allows you to include a simple statistic in your website showing the flags and hits of the countries your visitors came from.",
     "homepage": "http://github.com/sgiehl/piwik-plugin-FlagCounter",
     "license": "GPL v3+",
@@ -1359,9 +1359,9 @@
     "displayName": "Rebel OIDC"
   },
   "ReferrersManager": {
-    "sha256": "802de7f397873f40defa95e679d3c0f7d222dd81e35a47133fcbdb46b763728e",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/ReferrersManager/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "8d1f53cab7438d93ddffbc0ebc9be7a7907ddbe8df36c1f11ccce42536ce5e49",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/ReferrersManager/download/6.0.1",
+    "version": "6.0.1",
     "description": "Allows to view and manage the search engines, social networks, and AI assistants that Matomo is able to detect.",
     "homepage": "https://github.com/sgiehl/piwik-plugin-ReferrersManager",
     "license": "GPL v3+",
@@ -1413,9 +1413,9 @@
     "displayName": "Restrict Language Selection"
   },
   "RightToLeft": {
-    "sha256": "2b614279c3ec2a63a57e2923da42f154a04f58ab2e45332e7785fa0035d00347",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/RightToLeft/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "91f2efb800d6f2cde9116af84d2138d55854a673e429c24d2c08251b914d63bd",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/RightToLeft/download/6.0.1",
+    "version": "6.0.1",
     "description": "Right-to-left Matomo interface for Arabic, Persian, Hebrew, Urdu and every RTL language, applied per user.",
     "homepage": "https://openmost.com/matomo/extensions/right-to-left",
     "license": "GPL v3+",
