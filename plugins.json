@@ -126,9 +126,9 @@
     "displayName": "Auto Login"
   },
   "Bandwidth": {
-    "sha256": "8bad6c5d32dcc870260ebe1faa4353a6c30890274f34bd01f2fd5e16ecd4efe3",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Bandwidth/download/6.0.2",
-    "version": "6.0.2",
+    "sha256": "62f22ea380392afc26c1d5e4e15436362bae3c03194775862d04808b68f27571",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Bandwidth/download/6.0.3",
+    "version": "6.0.3",
     "description": "Monitor Bandwidth for each page, download, and measure overall traffic in bytes. For requirements check out the description.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -432,9 +432,9 @@
     "displayName": "Development Toogle"
   },
   "DeviceDetectorCache": {
-    "sha256": "a3f9efccac1feb3ad832d8e0037cf99c64cd38096a1cd5fdf80f0da8f253ebbd",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/DeviceDetectorCache/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "f9776cf33a7f34c659840ed478068bee83c23c650c223d6784072e2f259d3b8f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/DeviceDetectorCache/download/6.0.2",
+    "version": "6.0.2",
     "description": "Makes tracking faster by detecting many devices, operating systems, bots, and browsers from a cache.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -648,9 +648,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "f72102357cebb97d6a0bbda606edcd7b1b9183948e08841a82654be8dcc07d88",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.16.0",
-    "version": "6.16.0",
+    "sha256": "6214d8906f37166ae8d93538899bafb32d37dd4a3b12948248fa473384260fa1",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.18.0",
+    "version": "6.18.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -675,9 +675,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "b2c7bf5bb89bd6d1ea633dcfa23716fdc5e179e628895bf2a221f212b5c9b9b3",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.6.0",
-    "version": "6.6.0",
+    "sha256": "7b76e2edba9d76e1207ab4eb070be5c99a21a8fc9480df6e603d4430e14d6875",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.8.0",
+    "version": "6.8.0",
     "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
@@ -783,9 +783,9 @@
     "displayName": "Goal Conversion Export"
   },
   "GoogleAnalyticsImporter": {
-    "sha256": "d7a6436fa1171887ea9c0f8e911502ff40d5263cc4851c11e27883a58c6fb60c",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/GoogleAnalyticsImporter/download/6.0.10",
-    "version": "6.0.10",
+    "sha256": "f12e1b7ca374cb1d4d6e6caeaef8e47b0acea682a871413420e941501e6f5b46",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/GoogleAnalyticsImporter/download/6.0.11",
+    "version": "6.0.11",
     "description": "Import reports from a Google Analytics account into Matomo.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -981,9 +981,9 @@
     "displayName": "IP 2 Hostname"
   },
   "JsTrackerCustom": {
-    "sha256": "9cd4d67c29f9ef02d8239a154b8b5b1675ac80fad74ae41744ebf37bb644e87a",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/JsTrackerCustom/download/6.0.4",
-    "version": "6.0.4",
+    "sha256": "0b9868ff5f1587980223a1cdfa28cbcb90255ff3805014989b598c5820f838ad",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/JsTrackerCustom/download/6.0.5",
+    "version": "6.0.5",
     "description": "This plugin allows you to add custom JavaScript to Matomos tracking code.",
     "homepage": "https://www.innocraft.com",
     "license": "GPL v3+",
@@ -1152,18 +1152,18 @@
     "displayName": "Max Concurrent"
   },
   "McpServer": {
-    "sha256": "a854f31b6e571dc3ae741475e2adf1024d49c9b82fdf14b90bc5a6d7b69599c8",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/McpServer/download/6.0.1",
-    "version": "6.0.1",
+    "sha256": "a8bd485e6e68b36710fd627db912c4500434e297675e0cc79106c9b6cbcc452d",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/McpServer/download/6.1.0",
+    "version": "6.1.0",
     "description": "Connect Matomo to ChatGPT, Claude & MCP clients securely. Ask questions and get insights from your analytics instantly.",
     "homepage": "https://github.com/matomo-org/plugin-McpServer",
     "license": "GPL v3+",
     "displayName": "MCP Server"
   },
   "MicrosoftTeams": {
-    "sha256": "dca7fbf38f6f0dd3525c26b9700b999650c577fb34ad4c628a59f65ead6d27fb",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/MicrosoftTeams/download/6.0.5",
-    "version": "6.0.5",
+    "sha256": "cb54604cb858aa225bbed48f37b3e1ea76b6873044ee708c1548608031fef896",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/MicrosoftTeams/download/6.0.6",
+    "version": "6.0.6",
     "description": "Send Matomo reports and alerts to Microsoft Team channels, keeping your team informed and ready to act in real time.",
     "homepage": "",
     "license": "GPL v3+",
@@ -1350,9 +1350,9 @@
     "displayName": "Rebel Notifications"
   },
   "RebelOIDC": {
-    "sha256": "a6bd9bfa4bd6fabee351facdb6e486e97acd8a97f20101f99e913bb229964c98",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/RebelOIDC/download/5.2.1",
-    "version": "5.2.1",
+    "sha256": "5088c194207dc39b143acf0a2817b6b0a5179248ac3be4f3e185fe36ff9d2f1b",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/RebelOIDC/download/6.0.1",
+    "version": "6.0.1",
     "description": "Adds OIDC login to your Matomo instance.",
     "homepage": "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-RebelOIDC",
     "license": "GPL v3+",
@@ -1440,9 +1440,9 @@
     "displayName": "SMSalert"
   },
   "SecurityInfo": {
-    "sha256": "7c90cfc4847a77fdf54a74a892f64f99259f481aa827d48ac847cc74cca0feda",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/SecurityInfo/download/6.0.3",
-    "version": "6.0.3",
+    "sha256": "bb4af3d1295899c1bf8f03fdcd8f3c8f203dd68ded54e8e1cb9b0b02aa4b24dc",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/SecurityInfo/download/6.0.4",
+    "version": "6.0.4",
     "description": "Provides security information about your PHP environment and offers suggestions based on PhpSecInfo from the PHP Security Consortium.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
