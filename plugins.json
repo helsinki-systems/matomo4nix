@@ -675,9 +675,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "7b76e2edba9d76e1207ab4eb070be5c99a21a8fc9480df6e603d4430e14d6875",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.8.0",
-    "version": "6.8.0",
+    "sha256": "7ab9c1b63f3f0a9b975b40ff161e2720e3eb308894370d02abb8d2593091b15d",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.9.0",
+    "version": "6.9.0",
     "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
@@ -702,9 +702,9 @@
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "f448113923d6e683b3cc902512d268b7fd4ae12a06bc95637d82d54ce503079e",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.11.0",
-    "version": "5.11.0",
+    "sha256": "a59419b9f336c1b9e4b9fc3fc8bc28db63461bd8412baa1f8fe72921febb3a94",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.12.0",
+    "version": "5.12.0",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -1179,9 +1179,9 @@
     "displayName": "Migration"
   },
   "Missivus": {
-    "sha256": "29d12c940a517469203c6c7d915598db81d908346cb29ed0ebea59c6b77028f1",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Missivus/download/1.0.0",
-    "version": "1.0.0",
+    "sha256": "a9f622b2844ce7c79399c0a8521f1734869dba9001667074b986a3aa93ebe253",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Missivus/download/1.0.2",
+    "version": "1.0.2",
     "description": "Missivus for Matomo — send Matomo email through Microsoft Graph with application permissions and a shared mailbox. No SMTP, no user login.",
     "homepage": "https://missivus.com",
     "license": "GPL-3.0+",
@@ -1314,9 +1314,9 @@
     "displayName": "Protect Track ID"
   },
   "Provider": {
-    "sha256": "f98abc51f2cf74e516d02d98e2618874471678c3762631f68814a2423c7bb429",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Provider/download/6.0.3",
-    "version": "6.0.3",
+    "sha256": "6a9cfd44017d345771669a7a188c5de06094add15bafcaff339bd6525c8958e9",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Provider/download/6.0.4",
+    "version": "6.0.4",
     "description": "Reports the Internet Service Provider of the visitors.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1593,9 +1593,9 @@
     "displayName": "Swagger"
   },
   "TagManagerExtended": {
-    "sha256": "7326c2bd437313b8405609c64e56839aad27a68f1b2babec8047274d2f8d58d7",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/TagManagerExtended/download/6.1.2",
-    "version": "6.1.2",
+    "sha256": "9983bf3630f723f987a0dfe88fd6d35b2ae788ca60f05b44c52900944b106ec8",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/TagManagerExtended/download/6.1.4",
+    "version": "6.1.4",
     "description": "36 tag templates, more triggers and variables, bulk actions and a Custom HTML editor for Tag Manager.",
     "homepage": "https://openmost.com/matomo/extensions/tag-manager-extended",
     "license": "GPL v3+",
