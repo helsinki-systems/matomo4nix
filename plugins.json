@@ -180,9 +180,9 @@
     "displayName": "Campus Geo IP"
   },
   "CaptchaHub": {
-    "sha256": "d48fc81cc3995276ecc76f6a80e1482b9e5d115a011495490c0d29d34782f340",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CaptchaHub/download/1.1.0",
-    "version": "1.1.0",
+    "sha256": "a9231ca33715a6a37325f5e45e207a63d2198469448994efb953027ade5eebec",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CaptchaHub/download/1.2.1",
+    "version": "1.2.1",
     "description": "A Matomo plugin that adds captcha verification to the login form. Supports Google Recaptcha and Cloudflare Turnstile.",
     "homepage": "https://github.com/theveloper-ir/matomo-plugin-CaptchaHub/",
     "license": "GPL v3+",
@@ -648,9 +648,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "6214d8906f37166ae8d93538899bafb32d37dd4a3b12948248fa473384260fa1",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.18.0",
-    "version": "6.18.0",
+    "sha256": "1c056449d7db3b2235c0239852c6ac620fd964ba71e15b028c5f6ec180084634",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.19.0",
+    "version": "6.19.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -1755,9 +1755,9 @@
     "displayName": "Weather Widget"
   },
   "Webmetic": {
-    "sha256": "c6c3cf0d40a012c2b8464681161239f898c9beccecbb8463c80d69f9f557bf8a",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Webmetic/download/1.1.0",
-    "version": "1.1.0",
+    "sha256": "3da4c587be3c7fc44f8aa8f446bd2cdfd2c1336ef2c4531bb35371f5e7790e79",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Webmetic/download/2.0.0",
+    "version": "2.0.0",
     "description": "B2B visitor identification: see which companies visit your website. Adds a Companies report, dashboard widget, visitor log details and segments.",
     "homepage": "https://webmetic.de",
     "license": "GPL v3+",
