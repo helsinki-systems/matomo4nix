@@ -180,9 +180,9 @@
     "displayName": "Campus Geo IP"
   },
   "CaptchaHub": {
-    "sha256": "a9231ca33715a6a37325f5e45e207a63d2198469448994efb953027ade5eebec",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CaptchaHub/download/1.2.1",
-    "version": "1.2.1",
+    "sha256": "ddcd74a8107d928f8cca2e88a50250e5b0ccd08c2d0ae92a9a239a8fa7cc1df4",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CaptchaHub/download/2.0.0",
+    "version": "2.0.0",
     "description": "A Matomo plugin that adds captcha verification to the login form. Supports Google Recaptcha and Cloudflare Turnstile.",
     "homepage": "https://github.com/theveloper-ir/matomo-plugin-CaptchaHub/",
     "license": "GPL v3+",
@@ -648,9 +648,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "1c056449d7db3b2235c0239852c6ac620fd964ba71e15b028c5f6ec180084634",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.19.0",
-    "version": "6.19.0",
+    "sha256": "20ca091d45a9e529a5262be6f51ee2799a02f0140624607baa4d89847ecc7255",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.20.0",
+    "version": "6.20.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -675,9 +675,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "7ab9c1b63f3f0a9b975b40ff161e2720e3eb308894370d02abb8d2593091b15d",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.9.0",
-    "version": "6.9.0",
+    "sha256": "c89ae6c1781c89c2807bad877d1aef37ba31d05c99ec71652da34d8d97dff864",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.10.0",
+    "version": "6.10.0",
     "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
@@ -837,9 +837,9 @@
     "displayName": "Hidden Reports"
   },
   "HidePasswordReset": {
-    "sha256": "5153227bc2180e13958c77ac6c66ad5ca5acb9702ef20ebc0dbbbc1016cbee37",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/HidePasswordReset/download/5.4.0",
-    "version": "5.4.0",
+    "sha256": "39fe05cc0acd6d7f3d34e56713b6ffb1e98c27144e3f651f959804cd173cd7c4",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/HidePasswordReset/download/6.0.0",
+    "version": "6.0.0",
     "description": "Hides the Lost your password? option on login form and allows to replace with a different message.",
     "homepage": "https://github.com/jbrule/matomoplugin-HidePasswordReset",
     "license": "GPL v3+",
@@ -1539,9 +1539,9 @@
     "displayName": "Site Access Provisioner"
   },
   "SiteGroups": {
-    "sha256": "0100fd6da9462c4e57e1558c669bb9852b1457fa66964e2adc25938120172f6a",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/SiteGroups/download/6.0.3",
-    "version": "6.0.3",
+    "sha256": "575dd0b945a74f8d0fd0d9f3799beea3887c55f6fd0f588735fccddc0e268ffd",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/SiteGroups/download/6.1.1",
+    "version": "6.1.1",
     "description": "Organize your websites into groups and browse them by group in the website selector and All Websites.",
     "homepage": "https://openmost.com/matomo/extensions/site-groups",
     "license": "GPL v3+",
