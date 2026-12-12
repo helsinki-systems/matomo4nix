@@ -639,9 +639,9 @@
     "displayName": "Feed Press"
   },
   "FeinwerkCampaignManager": {
-    "sha256": "b29ad32af35eb011911a251eebb2a192e10a10643202c3afbe2b677433b58ff1",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.4.0",
-    "version": "5.4.0",
+    "sha256": "3b6fc37184b1ca3ba2f2fe729f10682f1b2d7647eee30994ae0fb9ce9d3d01b0",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.5.0",
+    "version": "5.5.0",
     "description": "Build clean campaign links for every website, keep them in one list and see visits and conversions per campaign.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignManager?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignManager",
     "license": "GPL v3+",
@@ -657,18 +657,18 @@
     "displayName": "Feinwerk Campaign Score"
   },
   "FeinwerkDashboardSegment": {
-    "sha256": "91fe475e0f530b227c8e73058f3355e37a865d6f4949de79a9319bfd0d4e0d40",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.1.1",
-    "version": "6.1.1",
+    "sha256": "a38e1f734483aa76065b2ff912c3ab7ba57d4f6b46bffa478c4bca202dd21603",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.2.0",
+    "version": "6.2.0",
     "description": "Give every dashboard widget its own segment and time range, plus one default segment for the whole dashboard. Compare audiences side by side.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSegment?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSegment",
     "license": "GPL v3+",
     "displayName": "Feinwerk Dashboard Segment"
   },
   "FeinwerkDashboardSharing": {
-    "sha256": "b7e858912c09a3350a42bf7f4af1744644516ae11f48d3e279332180cdfd6e35",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSharing/download/6.1.0",
-    "version": "6.1.0",
+    "sha256": "01f649353a8bc92147255c02df445563b639e27cbe697775e9dc62209ea1545e",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSharing/download/6.1.1",
+    "version": "6.1.1",
     "description": "Share a dashboard with your team. Colleagues subscribe to a read-only copy that updates itself whenever you change the original.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSharing?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSharing",
     "license": "GPL v3+",
@@ -1539,9 +1539,9 @@
     "displayName": "Site Access Provisioner"
   },
   "SiteGroups": {
-    "sha256": "575dd0b945a74f8d0fd0d9f3799beea3887c55f6fd0f588735fccddc0e268ffd",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/SiteGroups/download/6.1.1",
-    "version": "6.1.1",
+    "sha256": "7e3e1d7e94391efbd3cc8a117a7d7ef3b3fd39325316b830a910061b986308bb",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/SiteGroups/download/6.1.2",
+    "version": "6.1.2",
     "description": "Organize your websites into groups and browse them by group in the website selector and All Websites.",
     "homepage": "https://openmost.com/matomo/extensions/site-groups",
     "license": "GPL v3+",
