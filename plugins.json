@@ -657,9 +657,9 @@
     "displayName": "Feinwerk Campaign Score"
   },
   "FeinwerkDashboardSegment": {
-    "sha256": "a38e1f734483aa76065b2ff912c3ab7ba57d4f6b46bffa478c4bca202dd21603",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.2.0",
-    "version": "6.2.0",
+    "sha256": "b5799edd83a3db15c335de9ac2d2b9267464e0333e37526af75a67a913999f28",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.3.0",
+    "version": "6.3.0",
     "description": "Give every dashboard widget its own segment and time range, plus one default segment for the whole dashboard. Compare audiences side by side.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSegment?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSegment",
     "license": "GPL v3+",
@@ -675,9 +675,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "c89ae6c1781c89c2807bad877d1aef37ba31d05c99ec71652da34d8d97dff864",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.10.0",
-    "version": "6.10.0",
+    "sha256": "c39eebb783f369cedd7211c364577031b7ed874739edcd8a192626d27a817b3a",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.11.0",
+    "version": "6.11.0",
     "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
@@ -819,9 +819,9 @@
     "displayName": "Group Permissions"
   },
   "Hazelchat": {
-    "sha256": "dee4a0ff9adb9a5bd37c6f0b913bf278814dce83528857543fc9c3aac18d3611",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Hazelchat/download/0.1.0",
-    "version": "0.1.0",
+    "sha256": "5c9d4a914b4b07d590957779f643387c6b8996ec481e5ccda19110ed0fc37204",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Hazelchat/download/1.0.0",
+    "version": "1.0.0",
     "description": "Add the Hazelchat AI chat agent with Tag Manager and see chats and enquiries in Matomo, with a ready goal.",
     "homepage": "https://hazelchat.co/integrations/matomo/",
     "license": "GPL-3.0+",
