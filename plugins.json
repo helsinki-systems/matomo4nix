@@ -170,6 +170,24 @@
     "license": "GPL v3+",
     "displayName": "Brave Detector"
   },
+  "CampaignCosts": {
+    "sha256": "7c53bdc6cb8fbab4fdcb963a96bb27c44f7d438ee0491fc297057741d5f5d9c3",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CampaignCosts/download/6.0.5",
+    "version": "6.0.5",
+    "description": "Beta: Import ad costs from Google Ads, Microsoft Advertising (Bing Ads) or CSV and see ROAS, CPA and CPC next to Matomo campaigns.",
+    "homepage": "https://nam-tran.de/matomo-experte/",
+    "license": "GPL v3+",
+    "displayName": "Campaign Costs"
+  },
+  "CampaignNameCheck": {
+    "sha256": "5e070d6cc60ef8edd95fbcfd9cc6b6b0e684cc9b8e8ba306ea4d6b88511e487e",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CampaignNameCheck/download/6.0.2",
+    "version": "6.0.2",
+    "description": "Checks campaign names and UTM/MTM parameters against a naming scheme per website and reports naming issues, suggested spellings and visit counts.",
+    "homepage": "https://nam-tran.de",
+    "license": "GPL-3.0+",
+    "displayName": "Campaign Name Check"
+  },
   "CampusGeoIP": {
     "sha256": "96675f871094a0d49227ff5782aa1a59a6e9ff51b03851271d9582af3e088372",
     "url": "https://plugins.matomo.org/api/2.0/plugins/CampusGeoIP/download/5.0.3",
@@ -648,9 +666,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "20ca091d45a9e529a5262be6f51ee2799a02f0140624607baa4d89847ecc7255",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.20.0",
-    "version": "6.20.0",
+    "sha256": "27fa2bb0915c6fb0df3f5d39bd3a1f85a7bb12cbfe833edf9164d84a160b962f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.21.0",
+    "version": "6.21.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -702,9 +720,9 @@
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "a59419b9f336c1b9e4b9fc3fc8bc28db63461bd8412baa1f8fe72921febb3a94",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.12.0",
-    "version": "5.12.0",
+    "sha256": "5c4c5cb570aad32656cd7640fe7fc17caab688bf4cc677912c6bd6b35e47794c",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.13.0",
+    "version": "5.13.0",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -1231,6 +1249,15 @@
     "homepage": "https://github.com/Chardonneaur/PageviewUrlLookup",
     "license": "GPL v3+",
     "displayName": "Pageview Url Lookup"
+  },
+  "PaidClickChannels": {
+    "sha256": "2760bcf600c3a13cfa5d0dbde34ccfc230f5be5fe84676a98ab75c79cc80b088",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/PaidClickChannels/download/6.0.1",
+    "version": "6.0.1",
+    "description": "Beta: Groups Google and Microsoft ad clicks missing campaign tags. The plugin stores no click IDs. Matomo may retain IDs in hash routes or fragments.",
+    "homepage": "https://nam-tran.de/matomo-experte/",
+    "license": "GPL-3.0+",
+    "displayName": "Paid Click Channels"
   },
   "PasswordPolicyEnforcer": {
     "sha256": "e67d1df67cbf32c1702f9bc4a8213672d4892b90c0175659d586af9586d6d4aa",
