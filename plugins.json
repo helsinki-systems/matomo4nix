@@ -153,9 +153,9 @@
     "displayName": "Bee Liked DBIP"
   },
   "BotTracker": {
-    "sha256": "5334bc4e2967a36e5940a7b19a37707cd91c4332eacc18f52337fc3ecd323702",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/BotTracker/download/5.2.20",
-    "version": "5.2.20",
+    "sha256": "1235d4f1b605eac2710225328e0ee972f6d016035be51a83e46fddea350f8a16",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/BotTracker/download/6.0.0",
+    "version": "6.0.0",
     "description": "Detection of bots & spiders and count their visits without tracking them in the visitor-log.",
     "homepage": "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-BotTracker",
     "license": "GPL v3+",
@@ -180,9 +180,9 @@
     "displayName": "Campaign Costs"
   },
   "CampaignNameCheck": {
-    "sha256": "5e070d6cc60ef8edd95fbcfd9cc6b6b0e684cc9b8e8ba306ea4d6b88511e487e",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CampaignNameCheck/download/6.0.2",
-    "version": "6.0.2",
+    "sha256": "69b89f4e023daaf995bf42fb0e1f737233d5f96c13ffcc07cc93871c5696e6ef",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CampaignNameCheck/download/6.0.3",
+    "version": "6.0.3",
     "description": "Checks campaign names and UTM/MTM parameters against a naming scheme per website and reports naming issues, suggested spellings and visit counts.",
     "homepage": "https://nam-tran.de",
     "license": "GPL-3.0+",
@@ -666,9 +666,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "27fa2bb0915c6fb0df3f5d39bd3a1f85a7bb12cbfe833edf9164d84a160b962f",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.21.0",
-    "version": "6.21.0",
+    "sha256": "19877b3f042ad94b57db3d0974dff358ca11b976f9d02ba0115b899a98092309",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.22.0",
+    "version": "6.22.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -720,9 +720,9 @@
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "5c4c5cb570aad32656cd7640fe7fc17caab688bf4cc677912c6bd6b35e47794c",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.13.0",
-    "version": "5.13.0",
+    "sha256": "41ea5a1cc30dccd63d79198661eb15e43c39eca521f45b89f6101984279bdd16",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.14.0",
+    "version": "5.14.0",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -1728,9 +1728,9 @@
     "displayName": "Uptime Robot Monitor"
   },
   "UserConsole": {
-    "sha256": "a6f1df5e13d0ca612998351a696e5f0e3bc31178b455c4409cf9c0f5eec82132",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/UserConsole/download/5.0.9",
-    "version": "5.0.9",
+    "sha256": "cf7af034ba56df192fdd60927e282d836df49932cf3998f4108f82731cf857af",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/UserConsole/download/6.0.0",
+    "version": "6.0.0",
     "description": "Use the console to manage users, like adding users, reset password etc.",
     "homepage": "https://digitalist.cloud",
     "license": "GPL v3+",
