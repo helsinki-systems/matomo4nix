@@ -189,9 +189,9 @@
     "displayName": "Campaign Name Check"
   },
   "CampusGeoIP": {
-    "sha256": "96675f871094a0d49227ff5782aa1a59a6e9ff51b03851271d9582af3e088372",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CampusGeoIP/download/5.0.3",
-    "version": "5.0.3",
+    "sha256": "3e6d2630a0e6ed256b831ad6b4756a086ab3f983cc1523b7b142f365f64b2fd1",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CampusGeoIP/download/6.0.0",
+    "version": "6.0.0",
     "description": "This location provider is designed to geolocate ips across a campus in an intranet type environment.",
     "homepage": "https://github.com/jbrule/matomoplugin-CampusGeoIP",
     "license": "GPL v3+",
@@ -657,18 +657,18 @@
     "displayName": "Feed Press"
   },
   "FeinwerkCampaignManager": {
-    "sha256": "3b6fc37184b1ca3ba2f2fe729f10682f1b2d7647eee30994ae0fb9ce9d3d01b0",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.5.0",
-    "version": "5.5.0",
+    "sha256": "db036dc38c560ef9e8874fe71649b4c7949143657ba7d02d671c2db0643cfec2",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.5.1",
+    "version": "5.5.1",
     "description": "Build clean campaign links for every website, keep them in one list and see visits and conversions per campaign.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignManager?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignManager",
     "license": "GPL v3+",
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "19877b3f042ad94b57db3d0974dff358ca11b976f9d02ba0115b899a98092309",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.22.0",
-    "version": "6.22.0",
+    "sha256": "c13673ecfb13643ad4ce79a414bc70bfbd8be32e318713c7ec50bf50289ef384",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.23.0",
+    "version": "6.23.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -684,9 +684,9 @@
     "displayName": "Feinwerk Dashboard Segment"
   },
   "FeinwerkDashboardSharing": {
-    "sha256": "01f649353a8bc92147255c02df445563b639e27cbe697775e9dc62209ea1545e",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSharing/download/6.1.1",
-    "version": "6.1.1",
+    "sha256": "3e249e2ab4ddf6127f42bfe9b60e21e5f497f6402e2fbc2311861cb13e581e49",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSharing/download/6.2.0",
+    "version": "6.2.0",
     "description": "Share a dashboard with your team. Colleagues subscribe to a read-only copy that updates itself whenever you change the original.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSharing?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSharing",
     "license": "GPL v3+",
@@ -702,9 +702,9 @@
     "displayName": "Feinwerk Data Exploration"
   },
   "FeinwerkDeleteVisitsFilter": {
-    "sha256": "5b9d36b936457ba941071991cde955e73ea7efd7e5bf2314491868767df6e8e6",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.1.0",
-    "version": "6.1.0",
+    "sha256": "36c9757643983c4fd582c494f17e977b2a72e3bea0a2223f3966b1943c937d9f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.2.0",
+    "version": "6.2.0",
     "description": "Remove bots, spam and test traffic from Matomo: delete visits by segment, date range and website, check them first, safe for millions of visits.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDeleteVisitsFilter?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDeleteVisitsFilter",
     "license": "GPL v3+",
@@ -720,9 +720,9 @@
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "41ea5a1cc30dccd63d79198661eb15e43c39eca521f45b89f6101984279bdd16",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.14.0",
-    "version": "5.14.0",
+    "sha256": "106889ba818bc87d5576bd696e09a109785158d6afde0eb36b7d991913e682b7",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.14.1",
+    "version": "5.14.1",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -1143,9 +1143,9 @@
     "displayName": "Login Shibboleth"
   },
   "LoginTokenAuth": {
-    "sha256": "dc8cf832a815c17706ae608d87066c770490088da891f51118d8858f23286366",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/LoginTokenAuth/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "c6ef026f1725432e940f040ea994e953d2d948ad9c290abc1f2974364907f538",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/LoginTokenAuth/download/6.0.1",
+    "version": "6.0.1",
     "description": "Sign in to Matomo over api using the Users token_auth.",
     "homepage": "https://www.hd-cms.de",
     "license": "GPL v3+",
