@@ -657,18 +657,18 @@
     "displayName": "Feed Press"
   },
   "FeinwerkCampaignManager": {
-    "sha256": "db036dc38c560ef9e8874fe71649b4c7949143657ba7d02d671c2db0643cfec2",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.5.1",
-    "version": "5.5.1",
+    "sha256": "54b7df3b07192844de7de1a4e50ba754676fcf37aad70748780c2fd4ca057fc7",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.6.0",
+    "version": "5.6.0",
     "description": "Build clean campaign links for every website, keep them in one list and see visits and conversions per campaign.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignManager?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignManager",
     "license": "GPL v3+",
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "c13673ecfb13643ad4ce79a414bc70bfbd8be32e318713c7ec50bf50289ef384",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.23.0",
-    "version": "6.23.0",
+    "sha256": "24e508b888cf3d888908a13a3f2b929a1bf2dfd65e87d852aa8d8f5c102ba755",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.27.0",
+    "version": "6.27.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
