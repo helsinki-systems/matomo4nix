@@ -63,9 +63,9 @@
     "displayName": "Api Get With Sites Info"
   },
   "ApiReference": {
-    "sha256": "633c04b46f52c9dc07db6121196b96f10c2aacf4b579f267fc198a2af302fe8a",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/ApiReference/download/6.0.10",
-    "version": "6.0.10",
+    "sha256": "3f0cb60d3089523611d1bf3fd237d7a1c9be995b6580b9d534a7880458ac3e4b",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/ApiReference/download/6.0.11",
+    "version": "6.0.11",
     "description": "Modern interactive API documentation for Matomo based on OpenAPI (Swagger). Explore endpoints, parameters, and responses directly in your browser.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -126,9 +126,9 @@
     "displayName": "Auto Login"
   },
   "Bandwidth": {
-    "sha256": "8064d6f7078d5dd1b4fe30139acc13077b161c8a6d619091e1b03738844fe150",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Bandwidth/download/6.0.4",
-    "version": "6.0.4",
+    "sha256": "c9624891314b4a19ec8a262b8cbf827d4ef79db607b286cb9fbc884bb2bb5fb9",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Bandwidth/download/6.0.5",
+    "version": "6.0.5",
     "description": "Monitor Bandwidth for each page, download, and measure overall traffic in bytes. For requirements check out the description.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -306,9 +306,9 @@
     "displayName": "Crazy Egg Widget"
   },
   "CustomAlerts": {
-    "sha256": "d10c543cf4a983ea47e28922506dd0cda93aa2380759a39b7436d229140437e2",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomAlerts/download/6.0.6",
-    "version": "6.0.6",
+    "sha256": "ccbf32a8a5807dfe0d02fd822b94f2838ba835e7ef23074be6e8dae9785c7a9d",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomAlerts/download/6.0.7",
+    "version": "6.0.7",
     "description": "Create custom Alerts to be notified of important changes on your website or app!",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -351,18 +351,18 @@
     "displayName": "Custom Theme"
   },
   "CustomTranslations": {
-    "sha256": "0ed58acd78bee4a6d9df029678e4964aa0348cbae67759d71746e0b845d09b45",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomTranslations/download/6.0.5",
-    "version": "6.0.5",
+    "sha256": "0df4b85961ed6f958e9df8fe4d79e0e4111d250dc065bd8d66dfafa26f69143a",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomTranslations/download/6.0.6",
+    "version": "6.0.6",
     "description": "Translate entities and tracked values into different languages. For example Custom dimensions, dashboard names, custom report names, event values, ...",
     "homepage": "https://innocraft.com",
     "license": "GPL v3+",
     "displayName": "Custom Translations"
   },
   "CustomVariables": {
-    "sha256": "31b0ce0d2d62431814bc2c10f6fbf8c180eb416c8a4111910eb24bef7ad5b76d",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomVariables/download/6.0.4",
-    "version": "6.0.4",
+    "sha256": "904a2d5a653edcc7fba599297c19a53559fad5321a018e2d0704451ec1f749ca",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CustomVariables/download/6.0.5",
+    "version": "6.0.5",
     "description": "Categorise your visitors and actions with custom name-value pairs. Segment by these values and get more insights to draw the right conclusions.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -801,9 +801,9 @@
     "displayName": "Goal Conversion Export"
   },
   "GoogleAnalyticsImporter": {
-    "sha256": "6dc981c8b4e66fcbdc02e4031aff6cbce79b976868ce22df23b8c3bc71d27af3",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/GoogleAnalyticsImporter/download/6.0.12",
-    "version": "6.0.12",
+    "sha256": "dd43d806d0ac55779aacedf86dee20964cf1dca0a91a1245612d47d8c2f1f8bd",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/GoogleAnalyticsImporter/download/6.0.13",
+    "version": "6.0.13",
     "description": "Import reports from a Google Analytics account into Matomo.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -999,9 +999,9 @@
     "displayName": "IP 2 Hostname"
   },
   "JsTrackerCustom": {
-    "sha256": "72aedf613a8a6950754c82b068795db272e03a519f5dc283d02868d5f28762d2",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/JsTrackerCustom/download/6.0.6",
-    "version": "6.0.6",
+    "sha256": "9f2f0ceb0f3c1b9ae7b08f4e6af3792822657bcc0012818458bd8850eedc1732",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/JsTrackerCustom/download/6.0.7",
+    "version": "6.0.7",
     "description": "This plugin allows you to add custom JavaScript to Matomos tracking code.",
     "homepage": "https://www.innocraft.com",
     "license": "GPL v3+",
@@ -1089,9 +1089,9 @@
     "displayName": "Live Tab"
   },
   "LogViewer": {
-    "sha256": "415900ae22232f5f9bba2f9de69661d99da387b3d1dee5390b43d172aafc4f50",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/LogViewer/download/6.0.6",
-    "version": "6.0.6",
+    "sha256": "9bd7ed3ae6c59c655b279dd75f2c02bd6e4d765522a92ba7c21f842586ce4eba",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/LogViewer/download/6.0.7",
+    "version": "6.0.7",
     "description": "View log messages logged by Matomo.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1107,9 +1107,9 @@
     "displayName": "Login Http Auth"
   },
   "LoginLdap": {
-    "sha256": "d79642a917be232cdb0167d468944495644161efb9461ac3d9fc118b58c019d0",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/LoginLdap/download/6.0.10",
-    "version": "6.0.10",
+    "sha256": "1e4c96fb6c3087f060870b19e65deb78586801266be0c661633136ee5652111a",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/LoginLdap/download/6.0.11",
+    "version": "6.0.11",
     "description": "LDAP authentication and synchronization for Matomo.",
     "homepage": "https://github.com/matomo-org/plugin-LoginLdap",
     "license": "GPL v3+",
@@ -1152,9 +1152,9 @@
     "displayName": "Login Token Auth"
   },
   "MarketingCampaignsReporting": {
-    "sha256": "bfa6bd5ae59ce7ccd0b470f1270c448ae1ec231e89c067c8a806b2ce1613a767",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/MarketingCampaignsReporting/download/6.1.3",
-    "version": "6.1.3",
+    "sha256": "39ae27bbfeb023dfa225f0fe5755626e923d0280ef890bcf94a97e373249b554",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/MarketingCampaignsReporting/download/6.1.4",
+    "version": "6.1.4",
     "description": "Measure the effectiveness of your marketing campaigns. New reports, segments & track up to five channels: campaign, source, medium, keyword, content.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1179,18 +1179,18 @@
     "displayName": "MCP Server"
   },
   "MicrosoftTeams": {
-    "sha256": "ca7bcc342efeacbb8b5b2ff1314f1490a0c8533fba8d22de8e95619df761a443",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/MicrosoftTeams/download/6.0.7",
-    "version": "6.0.7",
+    "sha256": "1f99875ea26d4d72ec97adc5cbb8bdfc89c0d9a683212a1a02b79deb1ef9f1b6",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/MicrosoftTeams/download/6.0.8",
+    "version": "6.0.8",
     "description": "Send Matomo reports and alerts to Microsoft Team channels, keeping your team informed and ready to act in real time.",
     "homepage": "",
     "license": "GPL v3+",
     "displayName": "Microsoft Teams"
   },
   "Migration": {
-    "sha256": "d78c1c7b9519ffd7d3a499d3a452ccd47d8c3c046a296990cc14cb8d2f8b40f0",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Migration/download/6.1.1",
-    "version": "6.1.1",
+    "sha256": "6e594e9da90c3f2c8f42fc5236d8abe6d477d5cf6c7ddc354d6629c4824a4399",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Migration/download/6.2.0",
+    "version": "6.2.0",
     "description": "Migrate/copy any measurable (site, app, roll-up) from one Matomo to another Matomo.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1224,9 +1224,9 @@
     "displayName": "Moz Widget"
   },
   "OAuth2": {
-    "sha256": "0a3c033c89fd54ccdd47ed54d28ea799141fd819c854a4d23b627cd5f9d72bb4",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/OAuth2/download/6.1.3",
-    "version": "6.1.3",
+    "sha256": "2131d910211c81ec9be0483953772c94737de6a3ddd961df250a1ac81e08212b",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/OAuth2/download/6.1.4",
+    "version": "6.1.4",
     "description": "Provide secure access to the Matomo API using scoped permissions. No static credentials.",
     "homepage": "",
     "license": "GPL v3+",
@@ -1341,18 +1341,18 @@
     "displayName": "Protect Track ID"
   },
   "Provider": {
-    "sha256": "a96ec4682953f777fb59b47e0ab3ffce332172724a842356f7bde2eaa0390f05",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Provider/download/6.0.5",
-    "version": "6.0.5",
+    "sha256": "dabace6114be05c11d9a882e497b01fd1c554273c95201d0e23815a972827235",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Provider/download/6.0.6",
+    "version": "6.0.6",
     "description": "Reports the Internet Service Provider of the visitors.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
     "displayName": "Provider"
   },
   "QueuedTracking": {
-    "sha256": "5f2f311f674191f1050ac09717f6b796527db688feded9f6a7b9c1a0926d8448",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/QueuedTracking/download/6.0.8",
-    "version": "6.0.8",
+    "sha256": "7996a934021fd846a1fe2aa031ee715c11d189d063cdd63e5a7ed920a4b43e7a",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/QueuedTracking/download/6.0.9",
+    "version": "6.0.9",
     "description": "Scale your large traffic Matomo service by queuing tracking requests in Redis or MySQL for better performance and reliability when experiencing peaks.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1467,9 +1467,9 @@
     "displayName": "SMSalert"
   },
   "SecurityInfo": {
-    "sha256": "7e9c583431f0236418dc7eb2f2c6e29bf4e7db35c750e94b45fef967ecbd18c8",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/SecurityInfo/download/6.0.5",
-    "version": "6.0.5",
+    "sha256": "6654c62cc770558792f6772c1961cf355cdb1ad4b11a7deff8f4b46de40feb76",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/SecurityInfo/download/6.0.6",
+    "version": "6.0.6",
     "description": "Provides security information about your PHP environment and offers suggestions based on PhpSecInfo from the PHP Security Consortium.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1575,9 +1575,9 @@
     "displayName": "Site Groups"
   },
   "Slack": {
-    "sha256": "d2d3beef8979acd7f0a25cc34970e0295a0ec5c7a22c69e81dc9e523d1e48a07",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/Slack/download/6.0.6",
-    "version": "6.0.6",
+    "sha256": "58cc2f9cc97a3983abfb8e3c6ef868bfdb60bdc83cc9ab6e40937649bacb777d",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/Slack/download/6.0.7",
+    "version": "6.0.7",
     "description": "Send Matomo reports and alerts to Slack channels, keeping your team informed and ready to act in real time.",
     "homepage": "",
     "license": "GPL v3+",
@@ -1638,9 +1638,9 @@
     "displayName": "Tag Manager Input Extension"
   },
   "TasksTimetable": {
-    "sha256": "a2f67bfc6d59ecb5fd05cce9937e74fe4d080476426cd0e9b22c19b31b6b532d",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/TasksTimetable/download/6.0.3",
-    "version": "6.0.3",
+    "sha256": "9d436b6724e47b7fb8294e4f4f324c0c49f6737aad49faef6102670a553749ff",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/TasksTimetable/download/6.0.4",
+    "version": "6.0.4",
     "description": "List all maintenance tasks that are scheduled to run. Displays the task names and next execution time in a table.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
@@ -1674,18 +1674,18 @@
     "displayName": "Tracking Code Customizer"
   },
   "TrackingSpamPrevention": {
-    "sha256": "1ab309d5d96f854d74b1b97672a78e7b1f74b7b54fca686835bc36ca9c2890c6",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/TrackingSpamPrevention/download/5.2.3",
-    "version": "5.2.3",
+    "sha256": "2d13ccc8a4bec9b35f0e980e5b39529687c72a56e14a7a28780a8bb909eaa1ba",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/TrackingSpamPrevention/download/5.2.4",
+    "version": "5.2.4",
     "description": "This plugin offers various options to prevent spammers and bots from making your data inaccurate so you can rely on your data again.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
     "displayName": "Tracking Spam Prevention"
   },
   "TreemapVisualization": {
-    "sha256": "7405091ca997e1c8d18e5796e57f9f9e251904b046f3dd7a6742f47f2f4cce5e",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/TreemapVisualization/download/6.0.2",
-    "version": "6.0.2",
+    "sha256": "dd27d4889fb454a860296858edc4e880ae82068393bb0175337022d013712818",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/TreemapVisualization/download/6.0.3",
+    "version": "6.0.3",
     "description": "Visualise any report in Matomo as a Treemap. Click on the Treemap icon in each report to load the visualisation.",
     "homepage": "https://matomo.org",
     "license": "GPL v3+",
