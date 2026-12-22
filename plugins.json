@@ -9,9 +9,9 @@
     "displayName": "AOM"
   },
   "AdminNotification": {
-    "sha256": "6eec4856bd1b87cc4f208c7146d8c69cf53b2688b47b7b43d120bcf03cf54fc9",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/AdminNotification/download/5.1.0",
-    "version": "5.1.0",
+    "sha256": "1eba6211a67864f988fad11458296c1f0c91f92bbe06dba34e25b8d846729793",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/AdminNotification/download/6.0.0",
+    "version": "6.0.0",
     "description": "Adds the ability for Matomo (Piwik) administrators to include an informative message to all user's dashboards. This uses the built in Notification function.",
     "homepage": "https://github.com/jbrule/piwikplugin-AdminNotification",
     "license": "GPL v3+",
@@ -657,72 +657,72 @@
     "displayName": "Feed Press"
   },
   "FeinwerkCampaignManager": {
-    "sha256": "54b7df3b07192844de7de1a4e50ba754676fcf37aad70748780c2fd4ca057fc7",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.6.0",
-    "version": "5.6.0",
+    "sha256": "022667cf008cfe06305d14f4100d3c0c577f5fa33cb6fe1503b2560cffde59f7",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.7.0",
+    "version": "5.7.0",
     "description": "Build clean campaign links for every website, keep them in one list and see visits and conversions per campaign.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignManager?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignManager",
     "license": "GPL v3+",
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "24e508b888cf3d888908a13a3f2b929a1bf2dfd65e87d852aa8d8f5c102ba755",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.27.0",
-    "version": "6.27.0",
+    "sha256": "4a99837edbfbcc8b3e36a2c824e858d2d30acafd1e60579b2849e97726857641",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.34.0",
+    "version": "6.34.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
     "displayName": "Feinwerk Campaign Score"
   },
   "FeinwerkDashboardSegment": {
-    "sha256": "b5799edd83a3db15c335de9ac2d2b9267464e0333e37526af75a67a913999f28",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.3.0",
-    "version": "6.3.0",
-    "description": "Give every dashboard widget its own segment and time range, plus one default segment for the whole dashboard. Compare audiences side by side.",
+    "sha256": "d2869f02f7d8b1d0a8db7fee95e6861e6bb23c399cc60abbab12dd81111207f7",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.5.0",
+    "version": "6.5.0",
+    "description": "Give every report table on your dashboard its own segment and time range. One default segment filters the whole dashboard, graphs and real-time widgets included.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSegment?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSegment",
     "license": "GPL v3+",
     "displayName": "Feinwerk Dashboard Segment"
   },
   "FeinwerkDashboardSharing": {
-    "sha256": "3e249e2ab4ddf6127f42bfe9b60e21e5f497f6402e2fbc2311861cb13e581e49",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSharing/download/6.2.0",
-    "version": "6.2.0",
-    "description": "Share a dashboard with your team. Colleagues subscribe to a read-only copy that updates itself whenever you change the original.",
+    "sha256": "b4ee687c037c730d78e0dfb21d98ab4a2c03e81115a4f6966f0b120ea2a3bbff",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSharing/download/6.4.0",
+    "version": "6.4.0",
+    "description": "Share a dashboard with your team. Colleagues subscribe to a read-only copy that picks up your changes every time they open it.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSharing?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSharing",
     "license": "GPL v3+",
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "c39eebb783f369cedd7211c364577031b7ed874739edcd8a192626d27a817b3a",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.11.0",
-    "version": "6.11.0",
-    "description": "Ad hoc analysis from your raw data: free-form tables with a second dimension, trends and comparisons, without setting up a report.",
+    "sha256": "5656481f6b306b4f963307f56a434fe6862a54607fc5d78c5561edc998deaf32",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.12.0",
+    "version": "6.12.0",
+    "description": "Explore your raw data in free tables: up to three dimensions and a pivot, ten metrics, filters, comparisons and saved reports that Matomo archives.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
     "displayName": "Feinwerk Data Exploration"
   },
   "FeinwerkDeleteVisitsFilter": {
-    "sha256": "36c9757643983c4fd582c494f17e977b2a72e3bea0a2223f3966b1943c937d9f",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.2.0",
-    "version": "6.2.0",
+    "sha256": "822e7f1ffda1ebf21e4cbef3196d24a28632d06c20eb6ea27319b0639d9bea5c",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.3.0",
+    "version": "6.3.0",
     "description": "Remove bots, spam and test traffic from Matomo: delete visits by segment, date range and website, check them first, safe for millions of visits.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDeleteVisitsFilter?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDeleteVisitsFilter",
     "license": "GPL v3+",
     "displayName": "Feinwerk Delete Visits Filter"
   },
   "FeinwerkLiveDashboard": {
-    "sha256": "cc6a50dbcdd12b07c80b5322c59542449d8faf84de00b4d499bac3d1107dd052",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkLiveDashboard/download/5.1.1",
-    "version": "5.1.1",
+    "sha256": "56d80c804cb9d66435845c13ef8de9ca4baa6f1c9dfc62ea6b2d613d03ccd8e9",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkLiveDashboard/download/5.2.1",
+    "version": "5.2.1",
     "description": "See what happens on your website right now: live pages, top lists, campaigns, goals and a live map in one dashboard, fast even on busy sites.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkLiveDashboard?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkLiveDashboard",
     "license": "GPL v3+",
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "106889ba818bc87d5576bd696e09a109785158d6afde0eb36b7d991913e682b7",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.14.1",
-    "version": "5.14.1",
+    "sha256": "69473f472ac867512e5b8c826e496a21d59317252a09c2f0fa65243f9aa2b8f0",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.16.0",
+    "version": "5.16.0",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -738,9 +738,9 @@
     "displayName": "Flag Counter"
   },
   "ForceOIDCLogin": {
-    "sha256": "26b0df811bcc12009158430eea81bb7daf07252ccf3d588501181b1566e88238",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/ForceOIDCLogin/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "dae7393b7f53d2193ee27603d4cfda9bb663e5d6cb7214c53e7d46abb71c4da8",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/ForceOIDCLogin/download/6.1.0",
+    "version": "6.1.0",
     "description": "Force exclusive OIDC login by redirecting standard login attempts.",
     "homepage": "https://github.com/ihersua/ForceOIDCLogin",
     "license": "GPL v3+",
@@ -1368,9 +1368,9 @@
     "displayName": "Quick Exclude Visitor IP"
   },
   "RebelNotifications": {
-    "sha256": "5280d0714ccb58b1c737a90d3114012cf412bdf5a5d01d0583f4b2de657ea628",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/RebelNotifications/download/5.2.1",
-    "version": "5.2.1",
+    "sha256": "eb6fcd7093b29887c00384d3a5caebd67c34417bc9f1d60c01b93a8e3a372f75",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/RebelNotifications/download/6.0.0",
+    "version": "6.0.0",
     "description": "Show Notifications to your users.",
     "homepage": "https://digitalist.cloud",
     "license": "GPL v3+",
@@ -1557,9 +1557,9 @@
     "displayName": "Simple Sys Mon"
   },
   "SiteAccessProvisioner": {
-    "sha256": "87a8a0974d9e85935a855dff4baeb42656221efaba5a6a19dcaa1d8afb613213",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/SiteAccessProvisioner/download/5.0.0",
-    "version": "5.0.0",
+    "sha256": "f655eaea5b20ebbb915fc1e29c5fbced90396a485c189d6fac90cbd5780d473f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/SiteAccessProvisioner/download/6.0.0",
+    "version": "6.0.0",
     "description": "Provides a simple method to provision access to site analytics. Integration with Content Management System is highly advised.",
     "homepage": "https://github.com/jbrule/matomoplugin-SiteAccessProvisioner",
     "license": "GPL v3+",
@@ -1656,19 +1656,19 @@
     "displayName": "Top Pages By Actions"
   },
   "TrackerDomain": {
-    "sha256": "02f1bf9fcd9dbeb17e9cd4ff20a014c1190d90c5a8ca4c210e076d95bc8b1009",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/TrackerDomain/download/5.1.1",
-    "version": "5.1.1",
+    "sha256": "e8fd3bafa06889a766cb31d13d32633cf005169a40b052744259910b742b610f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/TrackerDomain/download/6.0.0",
+    "version": "6.0.0",
     "description": "Set Domain for js trackers, useful when your UI is on another domain.",
     "homepage": "https://digitalist.cloud",
     "license": "GPL v3+",
     "displayName": "Tracker Domain"
   },
   "TrackingCodeCustomizer": {
-    "sha256": "f1c5d72ed1b29fdec6c6a93e0c8a0aa29b1f0c48208bf3a3fc0bd556b2385504",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/TrackingCodeCustomizer/download/5.0.0",
-    "version": "5.0.0",
-    "description": "Allows Matomo admininstrators to customize the tracking code that is autogenerated for users. This is useful for directing requests to the correct ser.",
+    "sha256": "946cba391106228ea9fcd85743d69a5b31c6563afe3d9f5731ed7757e8b0804c",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/TrackingCodeCustomizer/download/6.0.0",
+    "version": "6.0.0",
+    "description": "Allows Matomo admininstrators to customize the tracking code that is autogenerated for users. This is useful for directing requests to the correct servers in a multi-server setup, include additional p.",
     "homepage": "https://github.com/jbrule/piwikplugin-TrackingCodeCustomizer",
     "license": "GPL v3+",
     "displayName": "Tracking Code Customizer"
