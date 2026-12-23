@@ -162,9 +162,9 @@
     "displayName": "Bot Tracker"
   },
   "BraveDetector": {
-    "sha256": "ccaf89480bdcc1dcebb7ea8aebc34681d15277d8d59f8e9bdf5efc8fd5767c84",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/BraveDetector/download/0.1.3",
-    "version": "0.1.3",
+    "sha256": "468580cb0ce2cbcd2148e6d7ee920e5560c583f2432b85481a1195d8316bd9bc",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/BraveDetector/download/6.0.0",
+    "version": "6.0.0",
     "description": "Simple plugin that adds the Brave User Agent to tracking requests when detected.",
     "homepage": "",
     "license": "GPL v3+",
@@ -657,27 +657,27 @@
     "displayName": "Feed Press"
   },
   "FeinwerkCampaignManager": {
-    "sha256": "022667cf008cfe06305d14f4100d3c0c577f5fa33cb6fe1503b2560cffde59f7",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.7.0",
-    "version": "5.7.0",
+    "sha256": "0dc43db7b6e6e55d6489fa34274080de2199673cc258d574037767d7e43cea95",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignManager/download/5.8.0",
+    "version": "5.8.0",
     "description": "Build clean campaign links for every website, keep them in one list and see visits and conversions per campaign.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignManager?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignManager",
     "license": "GPL v3+",
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "4a99837edbfbcc8b3e36a2c824e858d2d30acafd1e60579b2849e97726857641",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.34.0",
-    "version": "6.34.0",
+    "sha256": "7a6349f5ae86c9752bf0bcab17ed0dadaa1c849d98495eeb456dd4873ad820cd",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.37.0",
+    "version": "6.37.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
     "displayName": "Feinwerk Campaign Score"
   },
   "FeinwerkDashboardSegment": {
-    "sha256": "d2869f02f7d8b1d0a8db7fee95e6861e6bb23c399cc60abbab12dd81111207f7",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.5.0",
-    "version": "6.5.0",
+    "sha256": "0d862777196baf1666d38a97fe6f3ba8c1338a2e95bf5caacced68703493d81c",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDashboardSegment/download/6.6.0",
+    "version": "6.6.0",
     "description": "Give every report table on your dashboard its own segment and time range. One default segment filters the whole dashboard, graphs and real-time widgets included.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDashboardSegment?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDashboardSegment",
     "license": "GPL v3+",
@@ -693,36 +693,36 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "5656481f6b306b4f963307f56a434fe6862a54607fc5d78c5561edc998deaf32",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.12.0",
-    "version": "6.12.0",
+    "sha256": "f1510f9e57ab9346163c2b093f18ad3c546df5d0e643add1308456e1fc71c397",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.13.0",
+    "version": "6.13.0",
     "description": "Explore your raw data in free tables: up to three dimensions and a pivot, ten metrics, filters, comparisons and saved reports that Matomo archives.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
     "displayName": "Feinwerk Data Exploration"
   },
   "FeinwerkDeleteVisitsFilter": {
-    "sha256": "822e7f1ffda1ebf21e4cbef3196d24a28632d06c20eb6ea27319b0639d9bea5c",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.3.0",
-    "version": "6.3.0",
+    "sha256": "31f5ba264b8b5cd439c7994d50fe395f971656aadc5c6a035fdfafd0d2d2fa5f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.4.0",
+    "version": "6.4.0",
     "description": "Remove bots, spam and test traffic from Matomo: delete visits by segment, date range and website, check them first, safe for millions of visits.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDeleteVisitsFilter?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDeleteVisitsFilter",
     "license": "GPL v3+",
     "displayName": "Feinwerk Delete Visits Filter"
   },
   "FeinwerkLiveDashboard": {
-    "sha256": "56d80c804cb9d66435845c13ef8de9ca4baa6f1c9dfc62ea6b2d613d03ccd8e9",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkLiveDashboard/download/5.2.1",
-    "version": "5.2.1",
+    "sha256": "8b2b31b31970e246ad843f9997edf5e119feb6fa2bb7ffe9143ff24d3d0b14df",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkLiveDashboard/download/5.2.2",
+    "version": "5.2.2",
     "description": "See what happens on your website right now: live pages, top lists, campaigns, goals and a live map in one dashboard, fast even on busy sites.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkLiveDashboard?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkLiveDashboard",
     "license": "GPL v3+",
     "displayName": "Feinwerk Live Dashboard"
   },
   "FeinwerkMarketplaceConnector": {
-    "sha256": "69473f472ac867512e5b8c826e496a21d59317252a09c2f0fa65243f9aa2b8f0",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.16.0",
-    "version": "5.16.0",
+    "sha256": "dfef11f7159ccb90a729e6ab7efd45f3a5519f5852f74e2a8d412ad2521a3a13",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkMarketplaceConnector/download/5.17.0",
+    "version": "5.17.0",
     "description": "Free and paid Plugins for Matomo by Feinwerk, one click away: discover, install, update and license them right in your Matomo administration.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkMarketplaceConnector?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkMarketplaceConnector",
     "license": "GPL v3+",
@@ -1809,9 +1809,9 @@
     "displayName": "cache Buster"
   },
   "iPadDetector": {
-    "sha256": "c2f2598672be047618b7f750cd47daee2002dbeb22b4d12487b3aabf85270d5a",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/iPadDetector/download/5.0.0",
-    "version": "5.0.0",
+    "sha256": "b52d16f36b12fc61208a0d76283eff3498d559da21360d5586d7fde21cf4b63f",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/iPadDetector/download/6.0.0",
+    "version": "6.0.0",
     "description": "Simple plugin that allows Matomo to detect iPad devices as iPads instead of macOS Desktop devices.",
     "homepage": "",
     "license": "GPL v3+",
