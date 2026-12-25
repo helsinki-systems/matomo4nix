@@ -171,9 +171,9 @@
     "displayName": "Brave Detector"
   },
   "CampaignCosts": {
-    "sha256": "32d17ea6a4c74077cfaacd8d153013074b0d0cda21a1f9141eb1a20a6f91e493",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/CampaignCosts/download/6.0.6",
-    "version": "6.0.6",
+    "sha256": "855b76afb99d5e10b6c1ddbc0606395f1564cd47a2b8e8aa07ebd0ba31dfd181",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/CampaignCosts/download/6.0.7",
+    "version": "6.0.7",
     "description": "Beta: Import ad costs from Google Ads, Microsoft Advertising (Bing Ads) or CSV and see ROAS, CPA and CPC next to Matomo campaigns.",
     "homepage": "https://nam-tran.de/matomo-experte/",
     "license": "GPL v3+",
@@ -666,9 +666,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "fcb98b0f88e87e5597a42c92c2e29b0a6bca2ea4b5d967a8f3eb1d855d407e7b",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.43.0",
-    "version": "6.43.0",
+    "sha256": "a62feeb71399e6dcf001e12b7df0d3f533cb2c373927b6b7d8cbb79f2352e2f5",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.55.0",
+    "version": "6.55.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
@@ -702,9 +702,9 @@
     "displayName": "Feinwerk Data Exploration"
   },
   "FeinwerkDeleteVisitsFilter": {
-    "sha256": "31f5ba264b8b5cd439c7994d50fe395f971656aadc5c6a035fdfafd0d2d2fa5f",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.4.0",
-    "version": "6.4.0",
+    "sha256": "9b4fe023004ecb4ff6df8a71f91af4fbedb7303d95f5e20b2c3fb45954adfbd6",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDeleteVisitsFilter/download/6.5.0",
+    "version": "6.5.0",
     "description": "Remove bots, spam and test traffic from Matomo: delete visits by segment, date range and website, check them first, safe for millions of visits.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDeleteVisitsFilter?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDeleteVisitsFilter",
     "license": "GPL v3+",
@@ -1377,9 +1377,9 @@
     "displayName": "Rebel Notifications"
   },
   "RebelOIDC": {
-    "sha256": "5088c194207dc39b143acf0a2817b6b0a5179248ac3be4f3e185fe36ff9d2f1b",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/RebelOIDC/download/6.0.1",
-    "version": "6.0.1",
+    "sha256": "9d23eb5560bd3cb33902e9b343ad87c7b505ec01d9fdf9d92d6b589b922d3a4b",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/RebelOIDC/download/6.0.2",
+    "version": "6.0.2",
     "description": "Adds OIDC login to your Matomo instance.",
     "homepage": "https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-RebelOIDC",
     "license": "GPL v3+",
@@ -1449,9 +1449,9 @@
     "displayName": "Right To Left"
   },
   "SDG": {
-    "sha256": "9c5e8c2e5746ce724707c74bdea27543895238ecf9ca0421e59895058ff86c16",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/SDG/download/5.2.2",
-    "version": "5.2.2",
+    "sha256": "87ee61b8d7cb001b475f8093c9bc07719e94421a224a77bdd657a78811dc1c87",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/SDG/download/6.0.0",
+    "version": "6.0.0",
     "description": "Single Digital Gateway (SDG) for Your Europe portal.",
     "homepage": "https://digitalist.cloud/services/eu/sdg-plugin-for-matomo",
     "license": "GPL v3+",
