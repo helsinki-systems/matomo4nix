@@ -621,9 +621,9 @@
     "displayName": "Extra Api Information"
   },
   "ExtraTools": {
-    "sha256": "22dfe02a076fe93a5ba1f398a2826daf43d4f8446fc76714adf05c0ec8603051",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/ExtraTools/download/6.0.0",
-    "version": "6.0.0",
+    "sha256": "c5fb017d0f8881d83413447413af649aeeee83ac2d88efa86ccd8d1e6dcd41cf",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/ExtraTools/download/6.1.0",
+    "version": "6.1.0",
     "description": "Adds automatic installation from the console, db backups etc.",
     "homepage": "https://digitalist.cloud/matomo",
     "license": "GPL v3+",
@@ -666,9 +666,9 @@
     "displayName": "Feinwerk Campaign Manager"
   },
   "FeinwerkCampaignScore": {
-    "sha256": "a62feeb71399e6dcf001e12b7df0d3f533cb2c373927b6b7d8cbb79f2352e2f5",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.55.0",
-    "version": "6.55.0",
+    "sha256": "4d72147e2b446d9d07bc1e20050b699248980e9c3690c1b10d2698a270d6a6d6",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkCampaignScore/download/6.59.0",
+    "version": "6.59.0",
     "description": "One score for how clean your campaign tracking is, with every spelling variant, odd medium and missing value and a fix for each.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkCampaignScore?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkCampaignScore",
     "license": "GPL v3+",
