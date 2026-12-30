@@ -693,9 +693,9 @@
     "displayName": "Feinwerk Dashboard Sharing"
   },
   "FeinwerkDataExploration": {
-    "sha256": "11a4f1529cd05a3d94e506d192dd712c5142ae740d13577c91634883a8b86b78",
-    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.14.0",
-    "version": "6.14.0",
+    "sha256": "9f32b031641094810141d62a77b71c8657d7a697f5db643254f1dec632bd02f8",
+    "url": "https://plugins.matomo.org/api/2.0/plugins/FeinwerkDataExploration/download/6.15.0",
+    "version": "6.15.0",
     "description": "Explore your raw data in free tables: up to three dimensions and a pivot, ten metrics, filters, comparisons and saved reports that Matomo archives.",
     "homepage": "https://plugins.feinwerk.io/en/plugins/FeinwerkDataExploration?mtm_campaign=matomo-marketplace&mtm_source=FeinwerkDataExploration",
     "license": "GPL v3+",
